@@ -4,6 +4,11 @@
 
 **QQ 群** `1036343229` · **微信** `yunyun-aiai`（微信回复消息可能没有qq及时~）
 
+<p>
+  <img src="assets/qq-group.png" alt="QQ群二维码" width="140" height="140">
+  <img src="assets/wechat.png" alt="微信二维码" width="140" height="140">
+</p>
+
 质保期内订阅被取消，可联系我处理。**订阅质保不含封号**
 **都可开票**
 
